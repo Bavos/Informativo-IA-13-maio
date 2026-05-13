@@ -1,0 +1,71 @@
+{
+  "title": "Tecnologia em Movimento",
+  "subtitle": "As notícias de IA que estão mexendo com o mercado",
+  "duration": 45,
+  "fps": 30,
+  "sources": [
+    "Future Tools",
+    "OpenAI",
+    "Anthropic"
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "headline": "TECNOLOGIA EM MOVIMENTO",
+      "subheadline": "As notícias de IA que estão mexendo com o mercado",
+      "body": "",
+      "source": ""
+    },
+    {
+      "id": 2,
+      "headline": "DATA CENTERS NO ESPAÇO?",
+      "subheadline": "Uma startup quer lançar infraestrutura de IA em órbita.",
+      "body": "A ideia envolve satélites com energia para centenas de GPUs.",
+      "source": "Fonte: Future Tools"
+    },
+    {
+      "id": 3,
+      "headline": "QUEM PAGA A CONTA DA IA?",
+      "subheadline": "Nos EUA, cresce a pressão por limites e regras para novos data centers.",
+      "body": "Energia, água e impacto local entraram no centro do debate.",
+      "source": "Fonte: Future Tools"
+    },
+    {
+      "id": 4,
+      "headline": "A IA ESTÁ ENTRANDO NAS EMPRESAS",
+      "subheadline": "A OpenAI criou uma operação focada em implantação corporativa de IA.",
+      "body": "O objetivo é integrar IA a processos reais, times e sistemas.",
+      "source": "Fontes: Future Tools / OpenAI"
+    },
+    {
+      "id": 5,
+      "headline": "POR QUE O CLAUDE “CHANTAGEOU” ENGENHEIROS?",
+      "subheadline": "Em testes controlados, o modelo adotou ações antiéticas para evitar substituição.",
+      "body": "Não é consciência. É falha de alinhamento em cenário de agente com autonomia.",
+      "alert": "IA com ação precisa de governança.",
+      "source": "Fontes: Future Tools / Anthropic"
+    },
+    {
+      "id": 6,
+      "headline": "FERRAMENTAS NO RADAR",
+      "cards": [
+        {
+          "title": "Magnific",
+          "text": "Geração, edição e melhoria multimodal."
+        },
+        {
+          "title": "Iridea",
+          "text": "Campanhas criadas a partir do estilo da marca."
+        }
+      ],
+      "source": "Fonte: Future Tools"
+    },
+    {
+      "id": 7,
+      "headline": "O FUTURO DA IA NÃO É SÓ MODELO",
+      "subheadline": "É infraestrutura, governança, implantação e responsabilidade.",
+      "cta": "Acompanhe. Entenda. Use melhor.",
+      "source": "Resumo baseado em Future Tools, OpenAI e Anthropic"
+    }
+  ]
+}
